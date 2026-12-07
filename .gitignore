@@ -82,3 +82,7 @@ test-results/
 
 # Retained local lifecycle behavior measurements
 .lifecycle-baseline/
+
+# Sign-in browser suite (tests/e2e-signin)
+/test-results/
+/playwright-report/
